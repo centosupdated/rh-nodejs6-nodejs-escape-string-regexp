@@ -8,7 +8,7 @@
 Summary:       Escape RegExp special characters
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       1.0.5
-Release:       1%{?dist}
+Release:       2%{?dist}
 License:       MIT
 URL:           https://github.com/sindresorhus/escape-string-regexp
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -44,6 +44,9 @@ xo && ava
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.5-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 07 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.0.5-1
 - Updated with script
 
